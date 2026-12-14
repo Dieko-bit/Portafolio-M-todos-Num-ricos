@@ -8,6 +8,7 @@ Métodos Numéricos
 
 ## Contenido
 
-### Unidad 3
-- Actividad de clase 3 octubre 2026
-- Tarea 01 Unidad 03
+### Codigos evaluacion 1
+- Tarea 1 unidad 1
+- Tarea 1 unidad 2
+- tarea 2 unidad 1 
